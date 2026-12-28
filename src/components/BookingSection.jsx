@@ -12,7 +12,7 @@ const INITIAL_FORM = {
   name: '',
   email: '',
   phone: '',
-  preferredTime: 'Morning',
+  clinicSlot: 'Monday – Saturday (6:00 PM – 9:00 PM)',
   notes: '',
 };
 
@@ -62,12 +62,12 @@ export default function BookingSection() {
         },
         body: JSON.stringify({
           access_key: ACCESS_KEY,
-          subject: `New Appointment Request: ${formData.name} (${formData.preferredTime})`,
+          subject: `New Appointment Request: ${formData.name} (${formData.clinicSlot})`,
           from_name: 'Aastha Bone & Joint Clinic Website',
           name: formData.name.trim(),
           email: formData.email.trim() || 'Not provided',
           phone: formData.phone.trim(),
-          preferred_time: formData.preferredTime,
+          clinic_day_time: formData.clinicSlot,
           notes: formData.notes.trim() || 'None provided',
         }),
       });
@@ -100,7 +100,7 @@ export default function BookingSection() {
       'I would like to book an appointment:',
       `Name: ${formData.name.trim() || 'Not specified'}`,
       `Phone: ${formData.phone.trim() || 'Not specified'}`,
-      `Preferred Time: ${formData.preferredTime}`,
+      `Clinic Day & Time: ${formData.clinicSlot}`,
       formData.email.trim() ? `Email: ${formData.email.trim()}` : null,
       formData.notes.trim() ? `Notes: ${formData.notes.trim()}` : null,
     ]
@@ -139,21 +139,11 @@ export default function BookingSection() {
               </h2>
 
               {status === 'success' ? (
-                <div className="bg-white rounded-xl p-6 text-center space-y-3">
-                  <CheckCircle2 className="w-10 h-10 text-[#169A62] mx-auto" aria-hidden="true" />
+                <div className="bg-white rounded-xl p-8 text-center space-y-3">
+                  <CheckCircle2 className="w-12 h-12 text-[#169A62] mx-auto" aria-hidden="true" />
                   <h3 className="text-lg font-semibold text-[#111827]">
                     Appointment Request Sent
                   </h3>
-                  <p className="text-sm text-[#4B5563] max-w-md mx-auto leading-relaxed">
-                    {feedbackMessage}
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setStatus('idle')}
-                    className="inline-flex items-center justify-center rounded-full bg-[#F1F2EE] hover:bg-[#E7E8E3] text-[#111827] text-sm font-medium px-5 py-2.5 transition-colors mt-2"
-                  >
-                    Book Another Appointment
-                  </button>
                 </div>
               ) : (
                 <div className="space-y-4">
@@ -215,19 +205,22 @@ export default function BookingSection() {
                     </div>
 
                     <div>
-                      <label htmlFor="preferred-time" className="block text-xs font-medium text-[#4B5563] mb-1.5">
-                        Preferred Time
+                      <label htmlFor="clinic-slot" className="block text-xs font-medium text-[#4B5563] mb-1.5">
+                        Clinic Day &amp; Time
                       </label>
                       <select
-                        id="preferred-time"
-                        name="preferredTime"
-                        value={formData.preferredTime}
+                        id="clinic-slot"
+                        name="clinicSlot"
+                        value={formData.clinicSlot}
                         onChange={handleChange}
                         className="w-full rounded-lg bg-white px-4 py-3 text-sm text-[#111827] focus:outline-none focus:ring-2 focus:ring-[#169A62]/30"
                       >
-                        <option value="Morning">Morning</option>
-                        <option value="Evening">Evening</option>
-                        <option value="Any">Any</option>
+                        <option value="Monday – Saturday (6:00 PM – 9:00 PM)">
+                          Monday – Saturday · 6:00 PM – 9:00 PM
+                        </option>
+                        <option value="Sunday (12:00 PM – 2:00 PM)">
+                          Sunday · 12:00 PM – 2:00 PM
+                        </option>
                       </select>
                     </div>
                   </div>

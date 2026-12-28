@@ -1,25 +1,27 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import BookingSection from './components/BookingSection';
 import ClinicInfoGrid from './components/ClinicInfoGrid';
 import ServicesSection from './components/ServicesSection';
+import MapAndBookingSection from './components/MapAndBookingSection';
 import FaqSection from './components/FaqSection';
-import LocationSection from './components/LocationSection';
 import Footer from './components/Footer';
+import BackgroundCurves from './components/BackgroundCurves';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white text-[#111827]">
+    <div className="relative min-h-screen bg-white text-[#111827] overflow-x-hidden">
+      <BackgroundCurves />
       <Navbar />
-      <main>
+      <main className="relative z-10">
         <Hero />
-        <BookingSection />
         <ClinicInfoGrid />
         <ServicesSection />
+        <MapAndBookingSection />
         <FaqSection />
-        <LocationSection />
       </main>
-      <Footer />
+      <div className="relative z-10">
+        <Footer />
+      </div>
     </div>
   );
 }

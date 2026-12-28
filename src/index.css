@@ -16,3 +16,38 @@
     margin: 0;
   }
 }
+
+@keyframes curveFlowForward {
+  0% {
+    stroke-dashoffset: 12;
+  }
+  100% {
+    stroke-dashoffset: -102;
+  }
+}
+
+@keyframes curveFlowReverse {
+  0% {
+    stroke-dashoffset: -102;
+  }
+  100% {
+    stroke-dashoffset: 12;
+  }
+}
+
+.curve-flow-ltr {
+  stroke-dasharray: 10 110;
+  animation: curveFlowForward 9s linear infinite;
+}
+
+.curve-flow-rtl {
+  stroke-dasharray: 10 110;
+  animation: curveFlowReverse 11s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curve-flow-ltr,
+  .curve-flow-rtl {
+    animation: none;
+  }
+}
