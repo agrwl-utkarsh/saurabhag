@@ -1,133 +1,39 @@
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Services', href: '#services' },
-  { label: 'Approach', href: '#approach' },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Book Appointment', href: '#reservation' },
   { label: 'Location', href: '#location' },
 ];
 
-export const SERVICE_CATEGORIES = [
-  'All',
-  'Joint Replacement',
-  'Fracture & Trauma',
-  'Sports & Ligament',
-  'Bone & Pain Care',
-];
-
 export const SERVICES_DATA = [
-  // Joint Replacement
-  {
-    name: 'Joint Replacement Surgery',
-    category: 'Joint Replacement',
-    description: 'Comprehensive primary and revision joint arthroplasty for severe joint degeneration.',
-  },
   {
     name: 'Knee Replacement Surgery',
     category: 'Joint Replacement',
     description: 'Total and partial knee replacement focused on natural alignment and faster mobility.',
   },
   {
-    name: 'Shoulder Replacement Surgery',
+    name: 'Hip & Shoulder Replacement',
     category: 'Joint Replacement',
-    description: 'Anatomic and reverse shoulder arthroplasty for advanced arthritis or complex fractures.',
+    description: 'Joint arthroplasty for severe arthritis, avascular necrosis, or complex joint damage.',
   },
   {
-    name: 'Elbow Replacement',
-    category: 'Joint Replacement',
-    description: 'Targeted elbow joint reconstruction to restore pain-free daily arm movement.',
-  },
-
-  // Fracture & Trauma
-  {
-    name: 'Broken Collar Bone Surgery',
+    name: 'Fracture & Trauma Surgery',
     category: 'Fracture & Trauma',
-    description: 'Precision clavicle fixation for displaced fractures to ensure proper shoulder mechanics.',
+    description: 'Precision fixation for upper-limb, lower-limb, wrist, and collar bone fractures.',
   },
   {
-    name: 'Broken Shoulder Surgery',
+    name: 'Hip & Senior Fracture Care',
     category: 'Fracture & Trauma',
-    description: 'Surgical stabilization of proximal humerus and shoulder girdle fractures.',
+    description: 'Mobility-focused stabilization and recovery for hip injuries and osteoporotic fractures.',
   },
   {
-    name: 'Broken Wrist Surgery',
-    category: 'Fracture & Trauma',
-    description: 'Anatomic plate fixation for distal radius and wrist fractures preserving grip strength.',
-  },
-  {
-    name: 'Broken Hand Surgery',
-    category: 'Fracture & Trauma',
-    description: 'Delicate metacarpal fracture care designed for fine motor recovery.',
-  },
-  {
-    name: 'Broken Finger Surgery',
-    category: 'Fracture & Trauma',
-    description: 'Careful phalangeal alignment and fixation to prevent stiffness and deformity.',
-  },
-  {
-    name: 'Broken Foot Surgery',
-    category: 'Fracture & Trauma',
-    description: 'Stabilization of metatarsal, heel, and midfoot injuries for confident weight-bearing.',
-  },
-  {
-    name: 'Old Age Bone Fracture Treatment',
-    category: 'Fracture & Trauma',
-    description: 'Gentle, mobility-focused care for osteoporotic hip, spine, and limb fractures in seniors.',
-  },
-  {
-    name: 'Hip Injury Treatment',
-    category: 'Fracture & Trauma',
-    description: 'Prompt surgical and non-surgical management of hip trauma and neck-of-femur fractures.',
-  },
-
-  // Sports & Ligament
-  {
-    name: 'Bankart Repair Treatment',
+    name: 'Shoulder Dislocation & Bankart Repair',
     category: 'Sports & Ligament',
-    description: 'Arthroscopic labral stabilization for recurrent shoulder dislocations and instability.',
+    description: 'Arthroscopic labral stabilization for recurrent shoulder instability and sports injuries.',
   },
   {
-    name: 'Ligament Reconstruction Surgery',
-    category: 'Sports & Ligament',
-    description: 'ACL, PCL, and multi-ligament knee reconstruction to return safely to active life.',
-  },
-  {
-    name: 'Graft Treatment',
-    category: 'Sports & Ligament',
-    description: 'Bone and soft-tissue grafting procedures for non-union fractures and ligament defects.',
-  },
-  {
-    name: 'Orthopedic Surgery',
-    category: 'Sports & Ligament',
-    description: 'Evidence-based surgical solutions across complex musculoskeletal and trauma conditions.',
-  },
-
-  // Bone & Pain Care
-  {
-    name: 'Arthritis Treatment',
+    name: 'Arthritis & Joint Pain Care',
     category: 'Bone & Pain Care',
-    description: 'Structured medical, injection, and lifestyle management for osteoarthritis and joint inflammation.',
-  },
-  {
-    name: 'Osteoporosis Treatment',
-    category: 'Bone & Pain Care',
-    description: 'Bone mineral density evaluation and targeted therapy to strengthen fragile bones.',
-  },
-  {
-    name: 'Gout Treatment',
-    category: 'Bone & Pain Care',
-    description: 'Acute flare relief and long-term uric acid control to protect joint cartilage.',
-  },
-  {
-    name: 'Lower Back Pain Treatment',
-    category: 'Bone & Pain Care',
-    description: 'Conservative spine care for slip disc, sciatica, posture strain, and lumbar degeneration.',
-  },
-  {
-    name: 'Orthomolecular Medicine Facility',
-    category: 'Bone & Pain Care',
-    description: 'Nutritional and cellular-level bone and joint support alongside clinical orthopedics.',
+    description: 'Structured medical, injection, and rehabilitation care for osteoarthritis and joint inflammation.',
   },
 ];
 
@@ -164,9 +70,9 @@ export const FAQ_DATA = [
   // General
   {
     category: 'General',
-    question: 'Who is Dr. Saurabh Agarwal (Agrawal) and where does he practice in Moradabad?',
+    question: 'Who is Dr. Saurabh Agarwal and where does he practice in Moradabad?',
     answer:
-      'Dr. Saurabh Agarwal (also spelled Dr. Saurabh Agrawal) is a qualified Orthopedic Surgeon (MBBS, MS Orthopedics) practicing in Moradabad at Aastha Bone and Joint Clinic and Asian Vivekanand Hospital, Kanth Road (Opposite Government Polytechnic).',
+      'Dr. Saurabh Agarwal is a senior Orthopedic Surgeon (MBBS, MS Orthopedics, IMS BHU) with a Johnson & Johnson Fellowship, 25+ years of experience, and is an Ex-Consultant at Apollo Hospital. He practices in Moradabad at Aastha Bone and Joint Clinic, Kanth Road, near Muskan Nursing Home / Old MDA Office, Ashiyana Colony.',
   },
   {
     category: 'General',
@@ -204,7 +110,7 @@ export const FAQ_DATA = [
   // Appointments
   {
     category: 'Appointments',
-    question: 'How can I book an appointment at Aastha Bone and Joint Clinic or Asian Vivekanand Hospital?',
+    question: 'How can I book an appointment at Aastha Bone and Joint Clinic?',
     answer:
       'You can submit your preferred time directly through the booking form above, send your details via WhatsApp for quick coordination, or call the clinic reception during working hours.',
   },
@@ -216,9 +122,9 @@ export const FAQ_DATA = [
   },
   {
     category: 'Appointments',
-    question: 'Where is Asian Vivekanand Hospital located in Moradabad?',
+    question: 'Where is Aastha Bone and Joint Clinic located in Moradabad?',
     answer:
-      'It is located on Kanth Road, Opposite Government Polytechnic, Moradabad – 244001, Uttar Pradesh, with convenient access from across the city and nearby districts.',
+      'Aastha Bone and Joint Clinic is located on Kanth Road, near Muskan Nursing Home / Old MDA Office, Ashiyana Colony, Moradabad – 244001, Uttar Pradesh, with convenient access from across the city and nearby districts.',
   },
 
   // Treatment

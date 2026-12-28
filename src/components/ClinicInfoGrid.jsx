@@ -1,4 +1,4 @@
-import { Phone, Mail, Clock, MapPin, Check, FileText } from 'lucide-react';
+import { Phone, Mail, Clock, MapPin, Check } from 'lucide-react';
 import {
   CLINIC_PHONE_DISPLAY,
   CLINIC_PHONE_TEL,
@@ -11,13 +11,6 @@ const EXPECTATIONS = [
   'Orthopedic Examination',
   'Accurate Diagnosis & Guidance',
   'Personalized Treatment Plan',
-];
-
-const BRING_ITEMS = [
-  'Previous X-rays, MRI, or CT scan reports & films',
-  'List of current medications & supplements',
-  'Previous medical records or discharge summaries',
-  'Details of symptoms, injury history & duration',
 ];
 
 export default function ClinicInfoGrid() {
@@ -41,7 +34,31 @@ export default function ClinicInfoGrid() {
         </div>
 
         <div className="bg-[#F1F2EE] rounded-2xl p-4 sm:p-6 space-y-4">
-          {/* Top Row: 3 Equal White Cards */}
+          {/* Top Row: Full-Width About & What to Expect Card */}
+          <div className="bg-white rounded-xl p-6 sm:p-7">
+            <h3 className="text-lg font-semibold text-[#111827] mb-2.5">
+              About &amp; What to Expect
+            </h3>
+            <p className="text-sm text-[#4B5563] leading-relaxed mb-5 max-w-3xl">
+              Dr. Saurabh Agarwal completed his MBBS and MS (Orthopedics) from IMS, BHU, holds a
+              Johnson &amp; Johnson Fellowship, and brings 25+ years of clinical and surgical
+              experience. An Ex-Consultant at Apollo Hospital, he is dedicated to evidence-based
+              bone, joint, and trauma care in Moradabad—helping patients regain painless mobility
+              with clarity and compassion.
+            </p>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              {EXPECTATIONS.map((item) => (
+                <li key={item} className="flex items-center gap-2.5 text-sm text-[#111827]">
+                  <span className="w-5 h-5 rounded-full bg-[#169A62]/10 text-[#169A62] inline-flex items-center justify-center shrink-0">
+                    <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Bottom Row: 3 Equal White Cards */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {/* 1. Contact */}
             <div className="bg-white rounded-xl p-6 flex flex-col justify-between">
@@ -95,56 +112,10 @@ export default function ClinicInfoGrid() {
               </div>
               <h3 className="text-base font-semibold text-[#111827] mb-3">Location</h3>
               <p className="text-sm text-[#4B5563] leading-relaxed">
-                <span className="font-medium text-[#111827]">Aastha Bone and Joint Clinic</span>
-                , Moradabad &amp;{' '}
-                <span className="font-medium text-[#111827]">Asian Vivekanand Hospital</span>,
-                Kanth Road, Moradabad - 244001 (Opposite Government Polytechnic)
+                <span className="font-medium text-[#111827]">Aastha Bone and Joint Clinic</span>,
+                Kanth Road, near Muskan Nursing Home / Old MDA Office, Ashiyana Colony, Moradabad,
+                Uttar Pradesh 244001
               </p>
-            </div>
-          </div>
-
-          {/* Bottom Row: 2 Equal White Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {/* 1. About & What to Expect */}
-            <div className="bg-white rounded-xl p-6 sm:p-7">
-              <h3 className="text-lg font-semibold text-[#111827] mb-2.5">
-                About &amp; What to Expect
-              </h3>
-              <p className="text-sm text-[#4B5563] leading-relaxed mb-5">
-                Dr. Saurabh Agarwal (also spelled Dr. Saurabh Agrawal), MBBS, MS (Orthopedics), is
-                an Orthopedic Surgeon in Moradabad dedicated to evidence-based bone, joint, and
-                trauma care—helping patients regain painless mobility with clarity and compassion.
-              </p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                {EXPECTATIONS.map((item) => (
-                  <li key={item} className="flex items-center gap-2.5 text-sm text-[#111827]">
-                    <span className="w-5 h-5 rounded-full bg-[#169A62]/10 text-[#169A62] inline-flex items-center justify-center shrink-0">
-                      <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                    </span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* 2. What to Bring */}
-            <div className="bg-white rounded-xl p-6 sm:p-7">
-              <div className="flex items-center gap-2.5 mb-3">
-                <FileText className="w-5 h-5 text-[#169A62]" aria-hidden="true" />
-                <h3 className="text-lg font-semibold text-[#111827]">What to Bring</h3>
-              </div>
-              <p className="text-sm text-[#4B5563] leading-relaxed mb-4">
-                Having your recent reports on hand allows Dr. Agarwal to give you a precise
-                diagnosis during your very first visit.
-              </p>
-              <ul className="space-y-2.5">
-                {BRING_ITEMS.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-sm text-[#4B5563]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#169A62] mt-2 shrink-0" aria-hidden="true" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
             </div>
           </div>
         </div>

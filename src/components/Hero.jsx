@@ -17,7 +17,7 @@ export default function Hero() {
         </h1>
 
         <p className="mt-5 text-base sm:text-lg text-[#4B5563] max-w-2xl mx-auto leading-relaxed">
-          MBBS, MS (Orthopedics) · Aastha Bone and Joint Clinic &amp; Asian Vivekanand Hospital
+          MBBS, MS (Orthopedics), IMS BHU · Johnson &amp; Johnson Fellowship · Ex-Consultant, Apollo Hospital · 25+ Years of Experience
         </p>
 
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">

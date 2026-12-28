@@ -5,28 +5,21 @@
 
 // 1. Web3Forms Access Key (https://web3forms.com/)
 // Replace with your real Web3Forms access key to receive appointment emails.
-export const WEB3FORMS_ACCESS_KEY = 'YOUR_ACCESS_KEY_HERE';
+export const WEB3FORMS_ACCESS_KEY = 'e2a439fb-69e1-4231-b527-5fdf10952cef';
 
 // 2. Clinic Contact Details
-// Replace with your real clinic phone number, WhatsApp number (with country code, no '+'), and email.
-export const CLINIC_PHONE_DISPLAY = '+91 XXXXX XXXXX';
-export const CLINIC_PHONE_TEL = '+91XXXXXXXXXX';
-export const CLINIC_WHATSAPP_NUMBER = '91XXXXXXXXXX'; // Used in https://wa.me/91XXXXXXXXXX
-export const CLINIC_EMAIL = 'appointments@aasthabonejoint.com';
+export const CLINIC_PHONE_DISPLAY = '+91 98103 85996';
+export const CLINIC_PHONE_TEL = '+919810385996';
+export const CLINIC_WHATSAPP_NUMBER = '919810385996'; // Used in https://wa.me/919810385996
+export const CLINIC_EMAIL = 'saurabh.24090@gmail.com';
 
-// 3. Working Hours (Placeholder - update with exact OPD timings)
+// 3. Working Hours
 export const CLINIC_HOURS = [
-  { label: 'Mon – Sat (Morning)', time: '10:00 AM – 2:00 PM' },
-  { label: 'Mon – Sat (Evening)', time: '5:00 PM – 8:00 PM' },
-  { label: 'Sunday', time: 'Emergency / By Prior Appointment' },
+  { label: 'Monday – Saturday', time: '6:00 PM – 9:00 PM' },
+  { label: 'Sunday', time: '12:00 PM – 2:00 PM' },
 ];
 
-// 4. Doctor Photo
-// Drop Dr. Saurabh Agarwal's real photo in /public/ and update the path below.
-export const DOCTOR_PHOTO_SRC = '/dr-saurabh-agarwal-placeholder.jpg';
-export const DOCTOR_PHOTO_ALT = 'Dr. Saurabh Agarwal Orthopedic Surgeon Moradabad';
-
-// 5. Google Maps
+// 4. Google Maps
 export const GOOGLE_MAPS_LINK =
   'https://www.google.com/maps/search/?api=1&query=Aastha+Bone+and+Joint+Clinic+Moradabad';
 

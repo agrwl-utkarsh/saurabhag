@@ -20,7 +20,8 @@ export default function LocationSection() {
             Visit us in Moradabad
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#4B5563]">
-            Aastha Bone and Joint Clinic &amp; Asian Vivekanand Hospital, Kanth Road, Moradabad - 244001 (Opposite Government Polytechnic)
+            Aastha Bone and Joint Clinic, Kanth Road, near Muskan Nursing Home / Old MDA Office,
+            Ashiyana Colony, Moradabad, Uttar Pradesh 244001
           </p>
         </div>
 
@@ -39,7 +40,9 @@ export default function LocationSection() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 px-2 py-1">
             <div className="flex items-center gap-2.5 text-sm text-[#4B5563]">
               <MapPin className="w-4 h-4 text-[#169A62] shrink-0" aria-hidden="true" />
-              <span>Kanth Road, Opposite Government Polytechnic, Moradabad, UP 244001</span>
+              <span>
+                Kanth Road, near Muskan Nursing Home / Old MDA Office, Ashiyana Colony, Moradabad, UP 244001
+              </span>
             </div>
 
             <a

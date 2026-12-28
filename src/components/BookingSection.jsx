@@ -3,8 +3,6 @@ import { CheckCircle2, MessageCircle, Stethoscope, AlertCircle } from 'lucide-re
 import {
   WEB3FORMS_ACCESS_KEY,
   CLINIC_WHATSAPP_NUMBER,
-  DOCTOR_PHOTO_SRC,
-  DOCTOR_PHOTO_ALT,
 } from '../config/clinic';
 
 // Replace WEB3FORMS_ACCESS_KEY in src/config/clinic.js (or directly here) with your Web3Forms key.
@@ -118,22 +116,9 @@ export default function BookingSection() {
       className="scroll-mt-20 py-8 sm:py-12 px-4 sm:px-6 lg:px-8"
       aria-labelledby="booking-heading"
     >
-      <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
-        {/* Left Column: Doctor Consultation Photo */}
-        <div className="lg:col-span-5">
-          <div className="h-full min-h-[360px] sm:min-h-[460px] rounded-2xl overflow-hidden bg-[#F1F2EE]">
-            {/* Replace DOCTOR_PHOTO_SRC in src/config/clinic.js with Dr. Agarwal's real photo */}
-            <img
-              src={DOCTOR_PHOTO_SRC}
-              alt={DOCTOR_PHOTO_ALT}
-              className="w-full h-full object-cover object-top"
-              loading="eager"
-            />
-          </div>
-        </div>
-
-        {/* Right Column: Soft Stone Booking Card + Primary Pill CTA */}
-        <div className="lg:col-span-7 flex flex-col">
+      <div className="max-w-3xl mx-auto">
+        {/* Soft Stone Booking Card + Primary Pill CTA */}
+        <div className="flex flex-col">
           <form onSubmit={handleSubmit} noValidate className="flex flex-col flex-1">
             <div className="bg-[#F1F2EE] rounded-2xl p-6 sm:p-8 flex-1">
               {/* Doctor Avatar Badge */}
@@ -142,7 +127,7 @@ export default function BookingSection() {
                   <Stethoscope className="w-4 h-4" aria-hidden="true" />
                 </span>
                 <span className="text-sm font-medium text-[#111827]">
-                  Dr. Saurabh Agarwal · MBBS, MS (Orthopedics)
+                  Dr. Saurabh Agarwal · MBBS, MS (IMS BHU) · 25+ Years Exp.
                 </span>
               </div>
 
