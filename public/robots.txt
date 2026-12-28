@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace with your live domain sitemap URL
-Sitemap: https://www.drsaurabhagarwalortho.com/sitemap.xml
+Sitemap: https://drsaurabhagarwal.vercel.app/sitemap.xml
