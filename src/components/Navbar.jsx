@@ -22,7 +22,7 @@ export default function Navbar() {
             height={40}
             className="h-8 sm:h-9 lg:h-10 w-auto object-contain rounded-lg bg-white/95 p-0.5 shrink-0"
           />
-          <span>Aastha Bone &amp; Joint Clinic</span>
+          <span>Dr. Saurabh Agarwal</span>
         </a>
 
         {/* Desktop Navigation */}

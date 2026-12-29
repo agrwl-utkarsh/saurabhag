@@ -18,14 +18,16 @@ export default function Footer() {
           />
           <div>
             <p className="text-sm font-semibold text-[#111827]">
-              Aastha Bone and Joint Clinic
+              Dr. Saurabh Agarwal
             </p>
-            <p className="text-xs text-[#4B5563]">Dr. Saurabh Agarwal</p>
+            <p className="text-xs text-[#4B5563]">
+              DMR Hospital · Aastha Bone and Joint Clinic, Moradabad
+            </p>
           </div>
         </a>
 
         <p className="text-xs text-[#6B7280] text-center sm:text-right">
-          &copy; {currentYear} Aastha Bone and Joint Clinic. All rights reserved.
+          &copy; {currentYear} Dr. Saurabh Agarwal · Aastha Bone and Joint Clinic. All rights reserved.
         </p>
       </div>
     </footer>

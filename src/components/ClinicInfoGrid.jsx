@@ -1,4 +1,4 @@
-import { Phone, Mail, Clock, MapPin, Check } from 'lucide-react';
+import { Phone, Mail, Clock, MapPin, Check, Building2 } from 'lucide-react';
 import {
   CLINIC_PHONE_DISPLAY,
   CLINIC_PHONE_TEL,
@@ -23,13 +23,13 @@ export default function ClinicInfoGrid() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-2xl mx-auto mb-10">
           <p className="text-xs font-semibold uppercase tracking-widest text-[#169A62] mb-2">
-            About &amp; Visit Guide
+            About &amp; Consultation Timings
           </p>
           <h2
             id="clinic-info-heading"
             className="text-2xl sm:text-4xl font-semibold tracking-tight text-[#111827]"
           >
-            Everything you need for your visit
+            Where &amp; when to consult Dr. Saurabh Agarwal
           </h2>
         </div>
 
@@ -37,14 +37,17 @@ export default function ClinicInfoGrid() {
           {/* Top Row: Full-Width About & What to Expect Card */}
           <div className="bg-white rounded-xl p-6 sm:p-7">
             <h3 className="text-lg font-semibold text-[#111827] mb-2.5">
-              About &amp; What to Expect
+              About Dr. Saurabh Agarwal
             </h3>
-            <p className="text-sm text-[#4B5563] leading-relaxed mb-5 max-w-3xl">
+            <p className="text-sm text-[#4B5563] leading-relaxed mb-5 max-w-4xl">
               Dr. Saurabh Agarwal completed his MBBS and MS (Orthopedics) from IMS, BHU, holds a
               Johnson &amp; Johnson Fellowship, and brings 25+ years of clinical and surgical
-              experience. An Ex-Consultant at Apollo Hospital, he is dedicated to evidence-based
-              bone, joint, and trauma care in Moradabad—helping patients regain painless mobility
-              with clarity and compassion.
+              experience. An Ex-Consultant at Apollo Hospital, he consults in Moradabad at{' '}
+              <span className="font-medium text-[#111827]">DMR Hospital</span> (11:00 AM – 3:00 PM)
+              and{' '}
+              <span className="font-medium text-[#111827]">Aastha Bone and Joint Clinic</span>{' '}
+              (evening &amp; Sunday OPD)—helping patients regain painless mobility with clarity and
+              compassion.
             </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {EXPECTATIONS.map((item) => (
@@ -58,59 +61,94 @@ export default function ClinicInfoGrid() {
             </ul>
           </div>
 
-          {/* Bottom Row: 3 Equal White Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {/* 1. Contact */}
-            <div className="bg-white rounded-xl p-6 flex flex-col justify-between">
+          {/* Middle Row: Dual Consultation Schedule (Side-by-Side on Desktop, Stacked on Mobile) */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {/* Location 1: DMR Hospital */}
+            <div className="bg-white rounded-xl p-6 border border-[#169A62]/15 flex flex-col justify-between">
               <div>
-                <div className="w-9 h-9 rounded-full bg-[#F1F2EE] flex items-center justify-center text-[#169A62] mb-4">
-                  <Phone className="w-4 h-4" aria-hidden="true" />
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <div className="w-9 h-9 rounded-full bg-[#EDF6F1] flex items-center justify-center text-[#169A62]">
+                    <Building2 className="w-4 h-4" aria-hidden="true" />
+                  </div>
+                  <span className="text-xs font-medium text-[#128252] bg-[#EDF6F1] rounded-full px-3 py-1">
+                    Daytime Hospital OPD
+                  </span>
                 </div>
-                <h3 className="text-base font-semibold text-[#111827] mb-3">Contact</h3>
-                <div className="space-y-2 text-sm text-[#4B5563]">
-                  <p>
-                    <a
-                      href={`tel:${CLINIC_PHONE_TEL}`}
-                      className="hover:text-[#169A62] transition-colors font-medium text-[#111827]"
-                    >
-                      {CLINIC_PHONE_DISPLAY}
-                    </a>
-                  </p>
-                  <p className="flex items-center gap-2 break-all">
-                    <Mail className="w-3.5 h-3.5 text-[#6B7280] shrink-0" aria-hidden="true" />
-                    <a
-                      href={`mailto:${CLINIC_EMAIL}`}
-                      className="hover:text-[#169A62] transition-colors"
-                    >
-                      {CLINIC_EMAIL}
-                    </a>
-                  </p>
-                </div>
+                <h3 className="text-base font-semibold text-[#111827] mb-2">DMR Hospital</h3>
+                <p className="text-sm font-medium text-[#169A62] mb-2 flex items-center gap-2">
+                  <Clock className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  <span>11:00 AM – 3:00 PM</span>
+                </p>
+                <p className="text-sm text-[#4B5563]">
+                  Moradabad, Uttar Pradesh
+                </p>
               </div>
             </div>
 
-            {/* 2. Working Hours */}
+            {/* Location 2: Aastha Bone and Joint Clinic */}
+            <div className="bg-white rounded-xl p-6 border border-[#169A62]/15 flex flex-col justify-between">
+              <div>
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <div className="w-9 h-9 rounded-full bg-[#EDF6F1] flex items-center justify-center text-[#169A62]">
+                    <Clock className="w-4 h-4" aria-hidden="true" />
+                  </div>
+                  <span className="text-xs font-medium text-[#128252] bg-[#EDF6F1] rounded-full px-3 py-1">
+                    Evening &amp; Sunday Clinic
+                  </span>
+                </div>
+                <h3 className="text-base font-semibold text-[#111827] mb-2">
+                  Aastha Bone and Joint Clinic
+                </h3>
+                <ul className="space-y-1.5 text-sm text-[#4B5563] mb-2.5">
+                  {CLINIC_HOURS.map((slot) => (
+                    <li key={slot.label} className="flex flex-wrap items-baseline justify-between gap-2">
+                      <span className="font-medium text-[#111827]">{slot.label}</span>
+                      <span className="font-medium text-[#169A62]">{slot.time}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-xs text-[#6B7280] leading-relaxed">
+                  Kanth Road, near Muskan Nursing Home / Old MDA Office, Ashiyana Colony, Moradabad 244001
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Row: Contact & Location */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {/* Contact */}
             <div className="bg-white rounded-xl p-6">
               <div className="w-9 h-9 rounded-full bg-[#F1F2EE] flex items-center justify-center text-[#169A62] mb-4">
-                <Clock className="w-4 h-4" aria-hidden="true" />
+                <Phone className="w-4 h-4" aria-hidden="true" />
               </div>
-              <h3 className="text-base font-semibold text-[#111827] mb-3">Working Hours</h3>
-              <ul className="space-y-2 text-sm text-[#4B5563]">
-                {CLINIC_HOURS.map((slot) => (
-                  <li key={slot.label} className="flex flex-col">
-                    <span className="font-medium text-[#111827]">{slot.label}</span>
-                    <span>{slot.time}</span>
-                  </li>
-                ))}
-              </ul>
+              <h3 className="text-base font-semibold text-[#111827] mb-3">Contact</h3>
+              <div className="space-y-2 text-sm text-[#4B5563]">
+                <p>
+                  <a
+                    href={`tel:${CLINIC_PHONE_TEL}`}
+                    className="hover:text-[#169A62] transition-colors font-medium text-[#111827]"
+                  >
+                    {CLINIC_PHONE_DISPLAY}
+                  </a>
+                </p>
+                <p className="flex items-center gap-2 break-all">
+                  <Mail className="w-3.5 h-3.5 text-[#6B7280] shrink-0" aria-hidden="true" />
+                  <a
+                    href={`mailto:${CLINIC_EMAIL}`}
+                    className="hover:text-[#169A62] transition-colors"
+                  >
+                    {CLINIC_EMAIL}
+                  </a>
+                </p>
+              </div>
             </div>
 
-            {/* 3. Location */}
+            {/* Clinic Address */}
             <div className="bg-white rounded-xl p-6">
               <div className="w-9 h-9 rounded-full bg-[#F1F2EE] flex items-center justify-center text-[#169A62] mb-4">
                 <MapPin className="w-4 h-4" aria-hidden="true" />
               </div>
-              <h3 className="text-base font-semibold text-[#111827] mb-3">Location</h3>
+              <h3 className="text-base font-semibold text-[#111827] mb-3">Primary Clinic Address</h3>
               <p className="text-sm text-[#4B5563] leading-relaxed">
                 <span className="font-medium text-[#111827]">Aastha Bone and Joint Clinic</span>,
                 Kanth Road, near Muskan Nursing Home / Old MDA Office, Ashiyana Colony, Moradabad,
