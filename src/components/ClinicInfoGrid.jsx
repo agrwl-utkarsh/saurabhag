@@ -63,26 +63,59 @@ export default function ClinicInfoGrid() {
 
           {/* Middle Row: Dual Consultation Schedule (Side-by-Side on Desktop, Stacked on Mobile) */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {/* Location 1: DMR Hospital */}
+            {/* Location 1: DMR Superspeciality Hospital */}
             <div className="bg-white rounded-xl p-6 border border-[#169A62]/15 flex flex-col justify-between">
               <div>
-                <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                   <div className="w-9 h-9 rounded-full bg-[#EDF6F1] flex items-center justify-center text-[#169A62]">
                     <Building2 className="w-4 h-4" aria-hidden="true" />
                   </div>
-                  <span className="text-xs font-medium text-[#128252] bg-[#EDF6F1] rounded-full px-3 py-1">
-                    Daytime Hospital OPD
-                  </span>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="text-xs font-medium text-[#128252] bg-[#EDF6F1] rounded-full px-3 py-1">
+                      24&times;7 Emergency
+                    </span>
+                    <span className="text-xs font-medium text-[#128252] bg-[#EDF6F1] rounded-full px-3 py-1">
+                      Daytime Hospital OPD
+                    </span>
+                  </div>
                 </div>
-                <h3 className="text-base font-semibold text-[#111827] mb-2">DMR Hospital</h3>
-                <p className="text-sm font-medium text-[#169A62] mb-2 flex items-center gap-2">
-                  <Clock className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>11:00 AM – 3:00 PM</span>
+
+                <h3 className="text-base font-semibold text-[#111827] mb-2">
+                  DMR Superspeciality Hospital
+                </h3>
+
+                <div className="space-y-1.5 text-sm text-[#4B5563] mb-3">
+                  <p className="flex items-start gap-2">
+                    <Clock className="w-4 h-4 text-[#169A62] shrink-0 mt-0.5" aria-hidden="true" />
+                    <span>
+                      <span className="font-medium text-[#111827]">Dr. Agarwal&apos;s OPD:</span>{' '}
+                      <span className="font-medium text-[#169A62]">11:00 AM – 3:00 PM (Mon – Sat)</span>
+                    </span>
+                  </p>
+                  <p className="text-xs text-[#4B5563] pl-6">
+                    Hospital Hours: Mon – Sat: 11:00 AM – 11:00 PM (Sunday Closed; Emergency open 24/7)
+                  </p>
+                </div>
+
+                <p className="text-xs text-[#6B7280] leading-relaxed mb-3">
+                  Pili Kothi, Near PMS School, Civil Lines, Moradabad – 244001
                 </p>
-                <p className="text-sm text-[#4B5563]">
-                  Moradabad, Uttar Pradesh
+
+                <p className="text-xs text-[#4B5563] mb-3">
+                  <span className="font-medium text-[#111827]">Emergency &amp; Contact:</span>{' '}
+                  <a href="tel:05912411334" className="hover:text-[#169A62] transition-colors font-medium">
+                    0591-2411334
+                  </a>
+                  {' | '}
+                  <a href="tel:+917520435375" className="hover:text-[#169A62] transition-colors font-medium">
+                    +91 7520435375
+                  </a>
                 </p>
               </div>
+
+              <p className="text-[11px] font-medium text-[#128252] pt-3 border-t border-gray-100">
+                Superspeciality &amp; Trauma Care &bull; Surgery &amp; Inpatient Care &bull; Spine &amp; Back Pain Support
+              </p>
             </div>
 
             {/* Location 2: Aastha Bone and Joint Clinic */}
