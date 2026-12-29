@@ -7,26 +7,33 @@ export default function Navbar() {
   const [activeHref, setActiveHref] = useState('#home');
 
   return (
-    <header className="sticky top-0 z-50 bg-[#169A62] text-white">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-        {/* Brand */}
+    <header className="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-gray-100">
+      <div className="max-w-7xl mx-auto px-6 h-16 md:h-20 flex items-center justify-between gap-6">
+        {/* Left: Refined Doctor Branding */}
         <a
           href="/"
           onClick={() => setActiveHref('#home')}
-          className="inline-flex items-center gap-2.5 text-base sm:text-[17px] font-semibold tracking-tight text-white hover:text-white/90 transition-colors whitespace-nowrap"
+          className="inline-flex items-center gap-3 shrink-0 group"
         >
           <img
             src="/clinic-logo.png"
             alt="Aastha Bone and Joint Clinic Logo"
-            width={40}
-            height={40}
-            className="h-8 sm:h-9 lg:h-10 w-auto object-contain rounded-lg bg-white/95 p-0.5 shrink-0"
+            width={36}
+            height={36}
+            className="h-8 md:h-9 w-auto object-contain shrink-0"
           />
-          <span>Dr. Saurabh Agarwal</span>
+          <div className="flex flex-col leading-tight">
+            <span className="text-base md:text-lg font-semibold tracking-tight text-slate-900 group-hover:text-emerald-900 transition-colors whitespace-nowrap">
+              Dr. Saurabh Agarwal
+            </span>
+            <span className="text-[10px] font-medium tracking-[0.14em] text-emerald-800 uppercase whitespace-nowrap">
+              ORTHOPEDIC SURGEON
+            </span>
+          </div>
         </a>
 
-        {/* Desktop Navigation */}
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1.5">
+        {/* Center / Right: Uncluttered Navigation Links */}
+        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-8">
           {NAV_LINKS.map((link) => {
             const isActive = activeHref === link.href;
             return (
@@ -34,23 +41,29 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setActiveHref(link.href)}
-                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors whitespace-nowrap ${
+                className={`relative py-1 whitespace-nowrap text-sm font-medium transition-colors ${
                   isActive
-                    ? 'bg-white/20 text-white'
-                    : 'text-white/85 hover:bg-white/15 hover:text-white'
+                    ? 'text-emerald-900'
+                    : 'text-slate-600 hover:text-emerald-900'
                 }`}
               >
                 {link.label}
+                <span
+                  aria-hidden="true"
+                  className={`absolute left-0 right-0 -bottom-0.5 h-0.5 rounded-full bg-emerald-900 transition-transform duration-200 origin-left ${
+                    isActive ? 'scale-x-100' : 'scale-x-0'
+                  }`}
+                />
               </a>
             );
           })}
         </nav>
 
-        {/* Right CTA + Mobile Toggle */}
-        <div className="flex items-center gap-3">
+        {/* Right: Primary CTA + Mobile Toggle */}
+        <div className="flex items-center gap-3 shrink-0">
           <a
             href="#reservation"
-            className="hidden sm:inline-flex items-center justify-center rounded-full bg-white hover:bg-[#EDF6F1] text-[#128252] text-sm font-semibold px-5 py-2 transition-colors whitespace-nowrap"
+            className="hidden sm:inline-flex items-center justify-center rounded-full bg-emerald-900 text-white hover:bg-emerald-800 px-5 py-2.5 text-sm font-medium transition-all shadow-sm whitespace-nowrap"
           >
             Book Appointment
           </a>
@@ -60,7 +73,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileOpen}
-            className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-white hover:bg-white/15 transition-colors"
+            className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-slate-700 hover:text-emerald-900 hover:bg-emerald-50 transition-colors"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -71,7 +84,7 @@ export default function Navbar() {
       {mobileOpen && (
         <nav
           aria-label="Mobile navigation"
-          className="lg:hidden border-t border-white/15 bg-[#128252] px-4 py-4 space-y-1"
+          className="md:hidden border-t border-gray-100 bg-white px-6 py-5 space-y-2"
         >
           {NAV_LINKS.map((link) => {
             const isActive = activeHref === link.href;
@@ -83,21 +96,21 @@ export default function Navbar() {
                   setActiveHref(link.href);
                   setMobileOpen(false);
                 }}
-                className={`block px-3.5 py-2.5 rounded-xl text-sm font-medium transition-colors ${
+                className={`block px-4 py-3 rounded-xl text-base font-medium transition-colors ${
                   isActive
-                    ? 'bg-white/20 text-white'
-                    : 'text-white/85 hover:text-white hover:bg-white/15'
+                    ? 'bg-emerald-50 text-emerald-900'
+                    : 'text-slate-600 hover:text-emerald-900 hover:bg-emerald-50/60'
                 }`}
               >
                 {link.label}
               </a>
             );
           })}
-          <div className="pt-2">
+          <div className="pt-3">
             <a
               href="#reservation"
               onClick={() => setMobileOpen(false)}
-              className="flex items-center justify-center w-full rounded-full bg-white hover:bg-[#EDF6F1] text-[#128252] text-sm font-semibold px-5 py-3 transition-colors"
+              className="flex items-center justify-center w-full rounded-full bg-emerald-900 hover:bg-emerald-800 text-white text-sm font-medium px-5 py-3 transition-all shadow-sm"
             >
               Book Appointment
             </a>
