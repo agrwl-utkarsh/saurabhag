@@ -11,11 +11,18 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Brand */}
         <a
-          href="#home"
+          href="/"
           onClick={() => setActiveHref('#home')}
-          className="text-base sm:text-[17px] font-semibold tracking-tight text-white hover:text-white/90 transition-colors whitespace-nowrap"
+          className="inline-flex items-center gap-2.5 text-base sm:text-[17px] font-semibold tracking-tight text-white hover:text-white/90 transition-colors whitespace-nowrap"
         >
-          Aastha Bone &amp; Joint Clinic
+          <img
+            src="/clinic-logo.png"
+            alt="Aastha Bone and Joint Clinic Logo"
+            width={40}
+            height={40}
+            className="h-8 sm:h-9 lg:h-10 w-auto object-contain rounded-lg bg-white/95 p-0.5 shrink-0"
+          />
+          <span>Aastha Bone &amp; Joint Clinic</span>
         </a>
 
         {/* Desktop Navigation */}
