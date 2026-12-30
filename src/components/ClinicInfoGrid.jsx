@@ -59,9 +59,10 @@ export default function ClinicInfoGrid() {
         </div>
 
         {/* Existing Gray Outer Wrapper Container */}
-        <div className="bg-[#F1F2EE] rounded-2xl p-4 sm:p-6 space-y-6">
-          {/* 1. About Dr. Saurabh Agarwal (White card, 2-Column Split) */}
-          <div className="bg-white rounded-xl p-6 sm:p-7">
+        <div className="bg-[#F1F2EE] rounded-2xl p-4 sm:p-6">
+          {/* ONE Single Unified White Card */}
+          <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 lg:p-10 shadow-sm">
+            {/* 1. Top Half (2-Column Split) */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               {/* Left Column */}
               <div className="lg:col-span-7">
@@ -109,46 +110,37 @@ export default function ClinicInfoGrid() {
                 })}
               </div>
             </div>
-          </div>
 
-          {/* 2. Minimal 2-Column Practice Timings Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
-            {/* Card 1: DMR Hospital */}
-            <div className="bg-white rounded-xl p-6 sm:p-7 flex flex-col h-full">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-[#169A62] shrink-0">
-                  <Building2 className="w-5 h-5" aria-hidden="true" />
+            {/* 2. Bottom Half — Unified Availability Strip */}
+            <div className="border-t border-slate-100 mt-8 pt-6">
+              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-slate-500 shrink-0">
+                  <Clock className="w-4 h-4 text-[#169A62]" aria-hidden="true" />
+                  <span>CONSULTATION AVAILABILITY</span>
                 </div>
-                <h3 className="text-lg font-semibold text-[#111827]">DMR Hospital</h3>
-              </div>
 
-              <div className="bg-slate-50 rounded-xl p-4 border border-slate-100 space-y-2.5 mt-auto">
-                <div className="flex items-center justify-between gap-4 text-sm">
-                  <span className="font-medium text-[#111827]">Mon – Sat</span>
-                  <span className="font-semibold text-[#169A62]">11:00 AM – 3:00 PM</span>
-                </div>
-              </div>
-            </div>
+                <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-sm text-[#4B5563]">
+                  <div className="sm:border-r sm:border-slate-200 sm:pr-6">
+                    <span className="font-semibold text-[#111827]">DMR Hospital</span>
+                    {' — Mon – Sat: '}
+                    <span className="font-semibold text-[#169A62] whitespace-nowrap">
+                      11:00 AM – 3:00 PM
+                    </span>
+                  </div>
 
-            {/* Card 2: Aastha Bone and Joint Clinic */}
-            <div className="bg-white rounded-xl p-6 sm:p-7 flex flex-col h-full">
-              <div className="flex items-center gap-3 mb-5">
-                <div className="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-[#169A62] shrink-0">
-                  <Clock className="w-5 h-5" aria-hidden="true" />
-                </div>
-                <h3 className="text-lg font-semibold text-[#111827]">
-                  Aastha Bone and Joint Clinic
-                </h3>
-              </div>
-
-              <div className="bg-slate-50 rounded-xl p-4 border border-slate-100 space-y-2.5 mt-auto">
-                <div className="flex items-center justify-between gap-4 text-sm">
-                  <span className="font-medium text-[#111827]">Mon – Sat</span>
-                  <span className="font-semibold text-[#169A62]">6:00 PM – 9:00 PM</span>
-                </div>
-                <div className="flex items-center justify-between gap-4 text-sm">
-                  <span className="font-medium text-[#111827]">Sunday</span>
-                  <span className="font-semibold text-[#169A62]">12:00 PM – 2:00 PM</span>
+                  <div>
+                    <span className="font-semibold text-[#111827]">
+                      Aastha Bone and Joint Clinic
+                    </span>
+                    {' — Mon – Sat: '}
+                    <span className="font-semibold text-[#169A62] whitespace-nowrap">
+                      6:00 PM – 9:00 PM
+                    </span>
+                    {' | Sun: '}
+                    <span className="font-semibold text-[#169A62] whitespace-nowrap">
+                      12:00 PM – 2:00 PM
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
